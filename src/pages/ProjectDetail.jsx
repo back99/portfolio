@@ -67,6 +67,17 @@ export default function ProjectDetail() {
             <span className="visually-hidden"> (opens in a new tab)</span>
           </a>
         )}
+        {project.paperLink && (
+          <a
+            className="button-link"
+            href={project.paperLink}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read the paper
+            <span className="visually-hidden"> (opens in a new tab)</span>
+          </a>
+        )}
         <Link className="button-link ghost" to="/projects">Back to projects</Link>
       </p>
     </article>

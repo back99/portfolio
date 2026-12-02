@@ -25,8 +25,9 @@ export const projects = [
     approach:
       "Persistent CARLA servers run per GPU, with shared task coordination across nodes. A watchdog detects stalls and restarts the simulator, and job chains resubmit themselves to SLURM when the time allocation ends, so evaluations run overnight without a person watching. Each route is checkpointed so a restarted job continues from where it stopped.",
     outcome:
-      "The framework evaluated six agents over 13,059 routes. 94% of collected results came from jobs that would otherwise have been lost after a failure. The paper was accepted at WORKS 2026 (SC26 workshop).",
+      "The framework evaluated six agents over 13,059 routes. 94% of collected results came from jobs that would otherwise have been lost after a failure. The paper was published at WORKS 2026 (SC26 Workshops, IEEE).",
     link: "https://github.com/back99/HPC-CARLA",
+    paperLink: "https://www.computer.org/csdl/proceedings-article/sc-w/2026/122100a575/2lkuEbYj7cQ",
     media: [
       {
         type: "image",
